@@ -1,0 +1,41 @@
+name: Update Contribution City
+
+on:
+  schedule:
+    # Runs every day at 06:00 UTC (03:00 BRT)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-city:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Contribution City SVG
+        env:
+          # Optional: add a classic PAT with `read:user` as GH_PROFILE_TOKEN
+          # if you want private repository contributions included too.
+          GITHUB_TOKEN: ${{ secrets.GH_PROFILE_TOKEN || github.token }}
+        run: python scripts/generate_city.py --username rafael3790 --days 90 --output assets/contribution-city.svg
+
+      - name: Commit updated SVG if changed
+        run: |
+          git add assets/contribution-city.svg
+          if git diff --cached --quiet; then
+            echo "No changes in contribution-city.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update contribution city"
+          git push
