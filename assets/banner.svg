@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 205" width="920" height="205" role="img" aria-label="Rafael Carvalho Monteiro — N2 Support Engineer to Cloud and Applied AI">
+  <defs>
+    <clipPath id="chamfer">
+      <polygon points="0,0 904,0 920,16 920,205 16,205 0,189" />
+    </clipPath>
+    <linearGradient id="topStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="55%" stop-color="#7EE787" />
+      <stop offset="100%" stop-color="#FFB800" />
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D141F" />
+      <stop offset="100%" stop-color="#0A0E14" />
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity="0.025" />
+    </pattern>
+    <pattern id="caution" width="16" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="6" fill="#00F0FF" opacity="0.85" />
+    </pattern>
+    <filter id="cyanGlow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#chamfer)">
+    <!-- Base Background -->
+    <rect width="920" height="205" fill="url(#panelBg)" />
+    <rect width="920" height="205" fill="url(#scanlines)" />
+
+    <!-- Subtle decorative grid lines -->
+    <line x1="650" y1="0" x2="650" y2="205" stroke="#00F0FF" stroke-opacity="0.06" stroke-width="1" />
+    <line x1="0" y1="158" x2="920" y2="158" stroke="#00F0FF" stroke-opacity="0.05" stroke-width="1" />
+
+    <!-- Top caution accent bar -->
+    <rect width="920" height="6" fill="url(#caution)" />
+
+    <!-- Left identity block -->
+    <g transform="translate(34, 40)">
+      <!-- Tag pill -->
+      <polygon points="0,0 184,0 192,8 192,22 8,22 0,14" fill="#00F0FF" />
+      <text x="12" y="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0A0E14" letter-spacing="1.2">NETRUNNER // CLEAN OPS</text>
+
+      <!-- Status -->
+      <circle cx="212" cy="11" r="3.5" fill="#7EE787" />
+      <text x="222" y="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7EE787" letter-spacing="1">SYS_ONLINE</text>
+      <text x="318" y="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8B949E" letter-spacing="1">ID: RAFAEL3790</text>
+
+      <!-- Name -->
+      <text x="0" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#00F0FF" letter-spacing="-0.5" filter="url(#cyanGlow)">RAFAEL CARVALHO MONTEIRO</text>
+
+      <!-- Role subtitle -->
+      <text x="0" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#7EE787">N2 Support Engineer <tspan fill="#FFB800">//</tspan> Cloud &amp; Applied AI</text>
+
+      <!-- Metadata strip -->
+      <text x="0" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E" letter-spacing="0.8">SÃO PAULO, BR  |  REMOTE · EN/PT  |  NETWORKS · OBSERVABILITY · AUTOMATION</text>
+    </g>
+
+    <!-- Right telemetry panel -->
+    <g transform="translate(674, 38)">
+      <polygon points="0,0 202,0 212,10 212,130 10,130 0,120" fill="#111924" stroke="#7EE787" stroke-opacity="0.38" stroke-width="1" />
+      <line x1="14" y1="29" x2="198" y2="29" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+
+      <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#7EE787" letter-spacing="1">TELEMETRY</text>
+      <text x="198" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFB800">v2.6</text>
+
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+        <text x="14" y="51" fill="#8B949E">CIRCUITS</text>
+        <text x="198" y="51" text-anchor="end" fill="#E6EDF3" font-weight="600">1,000+</text>
+
+        <text x="14" y="73" fill="#8B949E">TICKETS/MO</text>
+        <text x="198" y="73" text-anchor="end" fill="#E6EDF3" font-weight="600">1,000+</text>
+
+        <text x="14" y="95" fill="#8B949E">EXP_SINCE</text>
+        <text x="198" y="95" text-anchor="end" fill="#E6EDF3" font-weight="600">2023</text>
+
+        <text x="14" y="117" fill="#8B949E">CERT</text>
+        <text x="198" y="117" text-anchor="end" fill="#FFB800" font-weight="700">CLF-C02 [WIP]</text>
+      </g>
+    </g>
+
+    <!-- Outer chamfer border -->
+    <polygon points="0.5,0.5 903.5,0.5 919.5,16.5 919.5,204.5 16.5,204.5 0.5,188.5" fill="none" stroke="#00F0FF" stroke-opacity="0.32" stroke-width="1" />
+
+    <!-- Bottom gradient bar -->
+    <rect x="0" y="202" width="920" height="3" fill="url(#topStripe)" />
+  </g>
+</svg>

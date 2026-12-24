@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 12" width="920" height="12" role="img" aria-label="Divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#7EE787" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFB800" stop-opacity="0.6" />
+    </linearGradient>
+  </defs>
+  <polygon points="0,6 6,2 18,2 22,6 18,10 6,10" fill="#00F0FF" opacity="0.65" />
+  <line x1="28" y1="6" x2="892" y2="6" stroke="url(#divGrad)" stroke-width="1.2" />
+  <polygon points="898,6 902,2 914,2 920,6 914,10 902,10" fill="#FFB800" opacity="0.65" />
+</svg>
